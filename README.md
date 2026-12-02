@@ -2,7 +2,7 @@
 
 定时抓取 cpolar 隧道列表，把名字含 `jenkins` 的隧道 URL 上报给 Worker，由 Worker 写入 Cloudflare KV。
 
-Worker 端部署、鉴权与接口说明见主 [README.md](README.md)。
+Worker 端部署、鉴权与接口说明见 [cf-worker-tunnel](https://github.com/Lawwaikit/cf-worker-tunnel)
 
 ## 工作流程
 
